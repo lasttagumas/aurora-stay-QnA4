@@ -32,8 +32,8 @@ with st.sidebar:
     k = st.slider(
         "k (chunks to retrieve)",
         min_value=1,
-        max_value=50,
-        value=50,
+        max_value=45,
+        value=45,
         help="Number of relevant chunks fetched from the vector store."
     )
 
